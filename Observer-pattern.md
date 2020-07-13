@@ -1,6 +1,10 @@
-Welcome to the audiobookfinder wiki!
+# Observer Pattern in Rust
 
 The first page is my now unused Observer pattern in Rust:
+It's a borrow (not consume) based observer for trait restricted observers with _sized_ data to sent.
+
+The link and the content below is an example of how to use plus test:
+
 https://play.rust-lang.org/?version=stable&mode=debug&edition=2018&gist=09cbace99fae84e547c8940a703ee377
 
     /// observer pattern
