@@ -1,12 +1,23 @@
 
-cargo install wasm-bindgen-cli
-cargo install cargo-make
 
+## must be nightly 
 rustup default nightly
-aarch64-linux-android
-wasm32-unknown-unknown
-armv7-linux-androideabi
-rustup target add i686-linux-android  
-rustup target add x86_64-linux-android
+## cargo targets needed 
+rustup target add
+ * aarch64-linux-android
+ * wasm32-unknown-unknown
+ * armv7-linux-androideabi
+ * i686-linux-android  
+ * x86_64-linux-android
 
-cargo install --force cbindgen  
+## additional software
+ * cargo install wasm-bindgen-cli
+ * cargo install cargo-make
+
+### cbindgen
+cargo install --force cbindgen
+
+###  dart bindgen
+https://lib.rs/crates/dart-bindgen
+
+cargo install --force dart-bindgen
