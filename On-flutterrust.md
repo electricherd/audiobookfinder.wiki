@@ -19,13 +19,20 @@ cargo install --force cbindgen
 
 ###  dart bindgen
 https://lib.rs/crates/dart-bindgen
-llvm
-+ libs from ubuntu (have pop_linux)
+
+Needed for https://apt.llvm.org/
+I have Pop!_Linux, direct download from packages from ubuntu.
+#### Part # LLVM
 * libpfm4
 * python3-pygments
 * libjs-underscore
 * libtinfo-dev
 * libncurses-dev
-https://apt.llvm.org/
+
+#### Part # Clang and co (without python-clang..)
+* lib32stdc++6
+* lib32gcc1
+* libc6-i386
+* lib32gcc-s1
 
 cargo install --force dart-bindgen
