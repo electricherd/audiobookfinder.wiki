@@ -1,4 +1,6 @@
-
+## About Flutterust
+https://github.com/shekohex/flutterust and
+https://dev.to/sunshine-chain/dart-meets-rust-a-match-made-in-heaven-9f5
 
 ## must be nightly 
 rustup default nightly
