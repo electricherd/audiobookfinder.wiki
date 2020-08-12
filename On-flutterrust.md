@@ -37,4 +37,4 @@ I have Pop!_Linux, direct download from packages from ubuntu.
 * libc6-i386
 * lib32gcc-s1
 
-cargo install --force dart-bindgen
+cargo install --force dart-bindgen --features cli
