@@ -1,1 +1,0 @@
-Hopefully working as http://solutionoptimist.com/awesome-github-tricks/
